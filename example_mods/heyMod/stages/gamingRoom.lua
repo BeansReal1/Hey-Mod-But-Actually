@@ -25,6 +25,6 @@ function onCreate()
 	makeAnimatedLuaSprite('tvGlow', 'gamingRoom/tvGlow', 581.4, 156.15);
 	addAnimationByPrefix('tvGlow', 'idle', 'tvGlow', 24, true);
 	setBlendMode('tvGlow', 'add');
-	addLuaSprite('tvGlow', false);
+	addLuaSprite('tvGlow', true);
 
 end
