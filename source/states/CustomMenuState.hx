@@ -542,19 +542,19 @@ class CustomMenuState extends MusicBeatState {
         var render:FlxSprite;
         switch(character) {
             case 'beans':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/beans'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderBeans'));
             case 'vam':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderVam'));
             case 'yabo':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
             case 'jay':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderJay'));
             case 'sil':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
             case 'cierra':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
             default:
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
         }
 
         render.x = x - render.width;
@@ -574,19 +574,19 @@ class CustomMenuState extends MusicBeatState {
         var render:FlxSprite;
         switch(character) {
             case 'beans':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/beans'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderBeans'));
             case 'vam':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderVam'));
             case 'yabo':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
             case 'jay':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderJay'));
             case 'sil':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
             case 'cierra':
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
             default:
-                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/yabo'));
+                render = new FlxSprite(-80).loadGraphic(Paths.image('charSelect/fighters/placeholderYabo'));
         }
 
         x = FlxG.width + render.width;
