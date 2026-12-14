@@ -559,6 +559,7 @@ class CustomMenuState extends MusicBeatState {
 
         render.x = x - render.width;
         render.y = y;
+        render.scale.set(0.70, 0.70);
 		renderItemsPlayer.add(render);
 
 /*         var square:FlxSprite = new FlxSprite();
@@ -592,6 +593,7 @@ class CustomMenuState extends MusicBeatState {
         x = FlxG.width + render.width;
         render.x = x;
         render.y = y;
+        render.scale.set(0.70, 0.70);
         render.flipX = true;
 		renderItemsOponent.add(render); 
 
